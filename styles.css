@@ -460,6 +460,37 @@ a { color: inherit; }
 
 .site-footer p { margin: 0; text-align: center; }
 
+
+/* ---------- colour blocks ---------- */
+
+.color-green { background: #1E4630; color: var(--paper); }
+.color-green h2, .color-green h3 { color: var(--paper); }
+.color-green p, .color-green .note, .color-green .three-up p { color: rgba(245, 237, 220, 0.87); }
+.color-green .contact-line a { color: var(--paper); }
+.color-green .community { border-top-color: rgba(245, 237, 220, 0.28); }
+.color-green .contact-logo {
+  background: var(--paper);
+  padding: 0.7rem 1rem;
+  border-radius: 14px;
+  width: 246px;
+}
+
+.color-gold { background: #E8A317; }
+.color-gold .note, .color-gold .included li { color: #4A3320; }
+.color-gold .included { border-left-color: var(--ink); }
+.color-gold .included li::before { color: var(--ink); }
+.color-gold .price-table th, .color-gold .price-table td { border-bottom-color: rgba(33, 23, 16, 0.3); }
+
+.color-red { background: #A8241B; color: var(--paper); }
+.color-red h2 { color: var(--paper); }
+.color-red p { color: rgba(245, 237, 220, 0.9); }
+.color-red .towns li {
+  background: var(--paper);
+  border-color: transparent;
+  color: var(--ink);
+  font-weight: 500;
+}
+
 /* ---------- mobile refinements ---------- */
 
 @media (max-width: 560px) {

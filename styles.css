@@ -563,3 +563,15 @@ a { color: inherit; }
 
 .color-gold .factors li, .color-gold .pricing-lede { color: #4A3320; }
 .color-gold .factors li::before { color: var(--ink); }
+
+.price-callout {
+  border-left: 3px solid var(--ink);
+  padding-left: 1.4rem;
+  align-self: start;
+}
+
+.price-callout .note { margin: 0; font-size: 1.05rem; line-height: 1.55; max-width: 42ch; }
+
+@media (min-width: 820px) {
+  .pricing-grid { align-items: start; }
+}

@@ -530,3 +530,36 @@ a { color: inherit; }
   .hero { padding: 6rem 0 5.25rem; }
   .section { padding: 4.75rem 0; }
 }
+
+.pricing-lede {
+  font-size: 1.05rem;
+  line-height: 1.55;
+  margin: 0 0 1.4rem;
+  max-width: 54ch;
+}
+
+.factors {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.factors li {
+  position: relative;
+  padding-left: 1.3rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.factors li::before {
+  content: "\2014";
+  position: absolute;
+  left: 0;
+  color: var(--amber);
+  font-weight: 700;
+}
+
+.color-gold .factors li, .color-gold .pricing-lede { color: #4A3320; }
+.color-gold .factors li::before { color: var(--ink); }

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://glowingpirate.github.io/ce-splitting/sitemap.xml

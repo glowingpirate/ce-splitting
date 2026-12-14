@@ -461,6 +461,18 @@ a { color: inherit; }
 .site-footer p { margin: 0; text-align: center; }
 
 
+.faq {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 68ch;
+}
+
+.faq h3 { margin: 0 0 0.3rem; }
+
+.faq p { color: var(--muted); margin: 0; }
+
+.faq a { color: var(--ink); }
+
 /* ---------- colour blocks ---------- */
 
 .color-green { background: #1E4630; color: var(--paper); }

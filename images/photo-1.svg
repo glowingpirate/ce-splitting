@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Placeholder for a photo of cut rounds waiting to be split">
+  <defs>
+    <linearGradient id="wood1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D8C8AF"/>
+      <stop offset="1" stop-color="#B29B7C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wood1)"/>
+  <g stroke="#9A8465" stroke-width="2" opacity="0.22">
+    <path d="M0 150 Q 300 120 600 155 T 1200 140"/>
+    <path d="M0 300 Q 320 270 610 305 T 1200 290"/>
+    <path d="M0 450 Q 280 420 590 455 T 1200 440"/>
+    <path d="M0 600 Q 310 570 600 605 T 1200 590"/>
+    <path d="M0 750 Q 290 720 605 755 T 1200 740"/>
+  </g>
+  <g fill="none" stroke="#8E7757" stroke-width="3" opacity="0.35">
+    <ellipse cx="300" cy="640" rx="130" ry="118"/>
+    <ellipse cx="300" cy="640" rx="86" ry="78"/>
+    <ellipse cx="300" cy="640" rx="42" ry="38"/>
+    <ellipse cx="720" cy="560" rx="150" ry="132"/>
+    <ellipse cx="720" cy="560" rx="100" ry="88"/>
+    <ellipse cx="720" cy="560" rx="48" ry="42"/>
+  </g>
+  <text x="600" y="130" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5" fill="#6E5C42" opacity="0.55">PHOTO COMING</text>
+</svg>

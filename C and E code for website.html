@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C&amp;E Wood Splitting &amp; Stacking | Lake Orion &amp; Oakland County, MI</title>
+  <meta name="description" content="Affordable on-property firewood splitting and stacking in Lake Orion, Rochester, and Oakland County, MI. We split and stack rounded logs already cut under 20 inches." />
+  <style>
+    :root {
+      --bark-dark: #1c1410;
+      --bark-brown: #2e2018;
+      --bark-mid: #4a3528;
+      --cream: #faf7f2;
+      --warm-stone: #f1ebe1;
+      --fire-red: #c8281e;
+      --fire-orange: #e8631a;
+      --fire-yellow: #f4a623;
+      --text-main: #221914;
+      --text-muted: #5c4b40;
+      --border: #dfd5c7;
+      --radius: 12px;
+      --shadow: 0 8px 24px rgba(28, 20, 16, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--cream);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: var(--bark-dark);
+      color: #f5efe6;
+      font-size: 0.88rem;
+      padding: 0.55rem 1rem;
+      text-align: center;
+      border-bottom: 2px solid var(--fire-orange);
+    }
+
+    .topbar a {
+      color: var(--fire-yellow);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    /* Header / Nav */
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .nav-wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+
+    .brand img {
+      height: 52px;
+      width: auto;
+    }
+
+    .brand-text {
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: 0.02em;
+      color: var(--bark-dark);
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--fire-red);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.15rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.94rem;
+      color: var(--bark-brown);
+    }
+
+    nav a:hover {
+      color: var(--fire-red);
+    }
+
+    .nav-cta {
+      background: var(--fire-red);
+      color: #ffffff !important;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      font-weight: 700;
+    }
+
+    .nav-cta:hover {
+      background: #a81f16;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #ffffff 0%, var(--warm-stone) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 3rem 1.25rem 3.5rem;
+    }
+
+    .hero-grid {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(232, 99, 26, 0.14);
+      color: var(--fire-red);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.9rem;
+    }
+
+    h1 {
+      font-size: clamp(1.95rem, 3.6vw, 2.85rem);
+      line-height: 1.15;
+      color: var(--bark-dark);
+      margin-bottom: 1rem;
+      font-weight: 900;
+    }
+
+    .hero p.lead {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      max-width: 58ch;
+    }
+
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.35rem;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--fire-red), var(--fire-orange));
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(200, 40, 30, 0.25);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.05);
+    }
+
+    .btn-secondary {
+      background: var(--bark-dark);
+      color: #ffffff;
+    }
+
+    .btn-secondary:hover {
+      background: var(--bark-brown);
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--bark-dark);
+      border: 2px solid var(--bark-dark);
+    }
+
+    .btn-outline:hover {
+      background: var(--warm-stone);
+    }
+
+    .pref-note {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .hero-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card img {
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+    }
+
+    .hero-card-caption {
+      padding: 1rem 1.2rem;
+      background: var(--bark-dark);
+      color: #f7f2ea;
+      font-size: 0.92rem;
+    }
+
+    .hero-card-caption strong {
+      color: var(--fire-yellow);
+    }
+
+    /* Sections */
+    section {
+      padding: 3.5rem 1.25rem;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 2rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+      color: var(--bark-dark);
+      margin-bottom: 0.45rem;
+      font-weight: 800;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      max-width: 66ch;
+      font-size: 1.02rem;
+    }
+
+    /* Cards Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.35rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      color: var(--bark-dark);
+      font-size: 1.2rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .card p, .card li {
+      color: var(--text-muted);
+      font-size: 0.97rem;
+    }
+
+    .card ul {
+      padding-left: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    .card li {
+      margin-bottom: 0.4rem;
+    }
+
+    .accent-top {
+      border-top: 4px solid var(--fire-orange);
+    }
+
+    .accent-red {
+      border-top: 4px solid var(--fire-red);
+    }
+
+    .accent-brown {
+      border-top: 4px solid var(--bark-mid);
+    }
+
+    .role-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--fire-red);
+      margin-bottom: 0.35rem;
+    }
+
+    /* Scope Banner */
+    .scope-box {
+      background: var(--warm-stone);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--fire-red);
+      border-radius: var(--radius);
+      padding: 1.4rem 1.5rem;
+      margin-top: 1.75rem;
+    }
+
+    .scope-box h3 {
+      font-size: 1.08rem;
+      color: var(--bark-dark);
+      margin-bottom: 0.35rem;
+    }
+
+    .scope-box p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    /* Steps & Pricing */
+    .alt-bg {
+      background: var(--warm-stone);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--fire-red);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+
+    .gallery-item {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .gallery-item figcaption {
+      padding: 0.75rem 0.95rem;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .gallery-note {
+      margin-top: 0.9rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Service Area */
+    .town-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-top: 1rem;
+    }
+
+    .town-tag {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--bark-dark);
+    }
+
+    .town-tag.highlight {
+      background: var(--bark-dark);
+      color: var(--fire-yellow);
+      border-color: var(--bark-dark);
+    }
+
+    /* Contact Section */
+    .contact-panel {
+      background: var(--bark-dark);
+      color: #faf7f2;
+      border-radius: 16px;
+      padding: 2.25rem;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .contact-panel h2 {
+      color: #ffffff;
+      font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+      margin-bottom: 0.6rem;
+    }
+
+    .contact-panel p {
+      color: #dfd5c7;
+      margin-bottom: 1.25rem;
+    }
+
+    .contact-details {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 1.35rem;
+    }
+
+    .contact-details div {
+      margin-bottom: 0.95rem;
+    }
+
+    .contact-details div:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--fire-yellow);
+      font-weight: 700;
+      margin-bottom: 0.15rem;
+    }
+
+    .contact-value {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    /* Footer */
+    footer {
+      background: #140e0b;
+      color: #bcae9f;
+      padding: 2.25rem 1.25rem;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    .footer-logo {
+      max-width: 190px;
+      margin: 0 auto 1rem;
+      filter: invert(1);
+      opacity: 0.9;
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .hero-grid,
+      .grid-3,
+      .grid-2,
+      .gallery-grid,
+      .contact-panel {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        display: none;
+      }
+
+      .hero-card img {
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    Serving Lake Orion, Rochester &amp; Oakland County (40-min radius) &bull; Text or Email for a Free Pile Survey: <a href="sms:9895535823">989-553-5823</a>
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#top" class="brand">
+        <img src="logo-color.png" alt="C&E Wood Splitting & Stacking Logo" />
+        <div class="brand-text">
+          C&amp;E Splitting &amp; Stacking
+          <span>Lake Orion, Michigan</span>
+        </div>
+      </a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing &amp; Survey</a>
+        <a href="#founders">About the Founders</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact" class="nav-cta">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="badge">Affordable On-Property Firewood Labor</span>
+          <h1>Have Rounded Logs Sitting in Your Yard? We Split &amp; Stack Them.</h1>
+          <p class="lead">
+            Don't pay steep delivered firewood prices when you already have wood on your property—and don't lose your weekend renting a splitter. C&amp;E turns your pre-cut rounded logs into neat, sturdy, burn-ready stacks right where you want them.
+          </p>
+          <div class="cta-group">
+            <a href="sms:9895535823?&body=Hi%20C%26E%2C%20I%27d%20like%20a%20quote%20for%20wood%20splitting%20and%20stacking." class="btn btn-primary">Text 989-553-5823</a>
+            <a href="mailto:c.and.e.splitting@gmail.com?subject=Firewood%20Splitting%20%26%20Stacking%20Quote" class="btn btn-secondary">Email for a Quote</a>
+            <a href="tel:9895535823" class="btn btn-outline">Call 989-553-5823</a>
+          </div>
+          <p class="pref-note">
+            <strong>Text or email preferred</strong> for fastest scheduling. Send your town and a quick photo of your pile!
+          </p>
+        </div>
+
+        <div class="hero-card">
+          <img src="wood-3258016_640.jpg" alt="Neatly stacked split firewood" />
+          <div class="hero-card-caption">
+            <strong>Clean Splits. Tight Stacks. Zero Hassle.</strong><br />
+            We work on your property using hand tools and an electric log splitter—leaving your yard tidy when we finish.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>What We Do</h2>
+          <p>Simple, focused labor on the firewood you already own—done safely, cleanly, and affordably on your property.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card accent-red">
+            <h3>1. On-Site Wood Splitting</h3>
+            <p>We split your existing rounded logs down to clean, stove- and firepit-ready sizes using splitting mauls, hatchets, and our electric log splitter.</p>
+          </div>
+
+          <div class="card accent-top">
+            <h3>2. Neat, Sturdy Stacking</h3>
+            <p>We stack your freshly split firewood tightly and safely in the exact spot you choose—along your rack, shed, or yard edge.</p>
+          </div>
+
+          <div class="card accent-brown">
+            <h3>3. Full Work-Area Cleanup</h3>
+            <p>When the last piece is stacked, we clear bark scraps and debris from the work zone and do a final walkthrough with you.</p>
+          </div>
+        </div>
+
+        <div class="scope-box">
+          <h3>Wood Requirement: Rounded Logs Cut Under 20 Inches</h3>
+          <p>
+            To keep our rates cheap and affordable, customers must provide <strong>rounded logs/rounds already cut to proper height—under 20 inches</strong> so they fit our splitter and work setup. We do not perform chainsaw bucking, tree cutting, brush removal, or wood hauling/delivery.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How Pricing & Surveying Works -->
+    <section id="pricing" class="alt-bg">
+      <div class="container">
+        <div class="section-header">
+          <h2>Cheap, Affordable Pricing — Quoted After a Free Pile Survey</h2>
+          <p>We price by the wood, not by the hour—so you know the exact cost upfront with no surprises or hidden fees.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="step-num">1</div>
+            <h3>Free On-Site Pile Survey</h3>
+            <p>We survey your pile in person (or start from photos you text or email us) and provide a clear, no-obligation quote before any work starts.</p>
+          </div>
+
+          <div class="card">
+            <div class="step-num">2</div>
+            <h3>Fair, Custom Per-Job Quote</h3>
+            <p>Every pile is different, so we quote each job based on what actually shapes the work:</p>
+            <ul>
+              <li>Amount of wood in the pile</li>
+              <li>Wood species, age &amp; dryness</li>
+              <li>Knots and splitting difficulty</li>
+              <li>Distance to move &amp; ease of stacking</li>
+              <li>Travel distance to your property</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="step-num">3</div>
+            <h3>Fraction of Buying Wood</h3>
+            <p>Buying split, stacked firewood locally is expensive. Because you already own the wood, you only pay for honest, affordable labor on your own pile.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About the Founders -->
+    <section id="founders">
+      <div class="container">
+        <div class="section-header">
+          <h2>About the Founders</h2>
+          <p>C&amp;E Splitting and Stacking is run by two local Oakland County students with hands-on business and wood-splitting experience—backed by experienced adult mentors.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card accent-red">
+            <span class="role-tag">Co-Owner &bull; Finance &amp; Admin</span>
+            <h3>Ethan Gamet</h3>
+            <p>
+              A Lake Orion High School student dual-enrolled at Oakland Community College and studying Entrepreneurship &amp; Marketing at OSTC. Ethan already runs Ethan's Dog Walking and handles C&amp;E's budgeting, records, invoicing, and customer communication.
+            </p>
+          </div>
+
+          <div class="card accent-top">
+            <span class="role-tag">Co-Owner &bull; Operations &amp; Quality</span>
+            <h3>Corey DeFrain</h3>
+            <p>
+              A Lake Orion High School student and owner-operator of Corey's Cuts Lawncare (managing 10+ local properties). Corey leads equipment care, on-site splitting and stacking, and stack quality and cleanup.
+            </p>
+          </div>
+
+          <div class="card accent-brown">
+            <span class="role-tag">Safety Training &amp; Adult Backing</span>
+            <h3>Mentorship &amp; Community</h3>
+            <p>
+              Retired certified carpenter Kelly DeFrain trains both founders on safe tool and splitter operation, while Marc and Christina Gamet serve as adult backers. We also set aside capped discounted jobs each quarter for neighbors in need.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="alt-bg">
+      <div class="container">
+        <div class="section-header">
+          <h2>Splitting &amp; Stacking Showcase</h2>
+          <p>Tightly stacked rows built for airflow, seasoning, and easy grabbing all winter long.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="abstract-4351547_640.jpg" alt="Splitting axe in wood block" />
+            <figcaption>Hand &amp; Powered Splitting for Pre-Cut Rounds</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="wood-4804700_640.jpg" alt="Freshly split hardwood stack" />
+            <figcaption>Consistent Piece Sizing for Fireplaces &amp; Fire Pits</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="holzstapel-4128026_640.jpg" alt="Long row of neatly stacked firewood" />
+            <figcaption>Straight, Stable Stacking Where You Want It</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="wood-3075862_640.jpg" alt="Seasoned split firewood pile" />
+            <figcaption>Turn Leftover Tree Rounds Into Usable Fuel</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="wood-1802488_640.jpg" alt="Close-up of stacked split logs" />
+            <figcaption>Tight Rows Built to Hold Through Michigan Weather</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="wood-3258016_640.jpg" alt="Full wall of stacked split firewood" />
+            <figcaption>Clean Finish &amp; Tidy Yard Cleanup</figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note">*Sample firewood photos shown; local job photos added as new stacks are completed.</p>
+      </div>
+    </section>
+
+    <!-- Service Area -->
+    <section id="area">
+      <div class="container">
+        <div class="card">
+          <h3>Service Area: Oakland County &amp; 40-Minute Radius</h3>
+          <p>
+            Based in <strong>Lake Orion, MI</strong>, we serve homeowners across Oakland County and surrounding communities within roughly a 40-minute drive—including:
+          </p>
+          <div class="town-tags">
+            <span class="town-tag highlight">Lake Orion</span>
+            <span class="town-tag highlight">Rochester &amp; Rochester Hills</span>
+            <span class="town-tag">Orion Township</span>
+            <span class="town-tag">Oxford</span>
+            <span class="town-tag">Auburn Hills</span>
+            <span class="town-tag">Clarkston</span>
+            <span class="town-tag">Oakland Township</span>
+            <span class="town-tag">Lake Angelus</span>
+            <span class="town-tag">Pontiac</span>
+            <span class="town-tag">Troy</span>
+            <span class="town-tag">Bloomfield Hills</span>
+            <span class="town-tag">Waterford</span>
+            <span class="town-tag">+ Within 40 Mins of Lake Orion</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="alt-bg">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <h2>Ready to Get That Wood Split &amp; Stacked?</h2>
+            <p>
+              Text or email us your town and a quick photo of your rounded logs (under 20 inches) or reach out to set up a free on-site survey.
+            </p>
+            <div class="cta-group">
+              <a href="sms:9895535823?&body=Hi%20C%26E%2C%20I%27d%20like%20a%20quote%20for%20wood%20splitting%20and%20stacking." class="btn btn-primary">Text 989-553-5823</a>
+              <a href="mailto:c.and.e.splitting@gmail.com?subject=Firewood%20Splitting%20%26%20Stacking%20Quote" class="btn btn-outline">Email Us</a>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <div>
+              <span class="contact-label">Text or Call (Text Preferred)</span>
+              <a href="tel:9895535823" class="contact-value">989-553-5823</a>
+            </div>
+            <div>
+              <span class="contact-label">Email (Preferred)</span>
+              <a href="mailto:c.and.e.splitting@gmail.com" class="contact-value">c.and.e.splitting@gmail.com</a>
+            </div>
+            <div>
+              <span class="contact-label">Home Base</span>
+              <span class="contact-value">Lake Orion, MI &bull; Oakland County</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="logo-bw.png" alt="C&E Wood Splitting & Stacking" class="footer-logo" />
+    <p>&copy; 2026 C&amp;E Wood Splitting &amp; Stacking &bull; Lake Orion, Michigan</p>
+    <p style="margin-top: 0.35rem; font-size: 0.82rem;">On-property splitting &amp; stacking of rounded logs under 20" &bull; 989-553-5823 &bull; c.and.e.splitting@gmail.com</p>
+  </footer>
+
+</body>
+</html>
